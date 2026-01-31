@@ -1,0 +1,936 @@
+/* ========== ESTILOS GENERALES ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #ecf0f1 0%, #f5f7fa 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    color: #2c3e50;
+}
+
+/* ========== FORMULARIOS DE LOGIN Y REGISTRO ========== */
+.contenedor-login {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.form-box {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form-box h2 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #7f8c8d;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #bdc3c7;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    background-color: #fff;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.form-footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #7f8c8d;
+}
+
+.form-footer a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.form-footer a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+/* ========== BOTONES ========== */
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+.btn-secondary {
+    background-color: #95a5a6;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #7f8c8d;
+}
+
+.btn-calcular {
+    background-color: #27ae60;
+    color: white;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.btn-calcular:hover {
+    background-color: #229954;
+}
+
+.btn-pagar {
+    background-color: #27ae60;
+    color: white;
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+}
+
+.btn-pagar:hover {
+    background-color: #229954;
+}
+
+.btn-logout {
+    background-color: #e74c3c;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn-logout:hover {
+    background-color: #c0392b;
+}
+
+/* ========== ALERTAS ========== */
+.alert {
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.alert-error {
+    background-color: #fadbd8;
+    color: #78281f;
+    border: 2px solid #f5b7b1;
+}
+
+.alert-success {
+    background-color: #d5f4e6;
+    color: #0b5345;
+    border: 2px solid #a9dfbf;
+}
+
+.alert strong {
+    font-weight: 600;
+}
+
+/* ========== SISTEMA DE VENTAS ========== */
+.contenedor-ventas {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header-ventas {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-left: 5px solid #3498db;
+}
+
+.header-ventas h1 {
+    color: #2c3e50;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.usuario-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.usuario-info p {
+    color: #7f8c8d;
+    font-size: 14px;
+}
+
+.usuario-info strong {
+    color: #2c3e50;
+}
+
+/* ========== FORMULARIO DE VENTAS NUEVO ========== */
+.formulario-ventas-nuevo {
+    background: white;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.contenedor-principal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin-bottom: 50px;
+    width: 100%;
+    min-height: 350px;
+}
+
+/* ========== SECCIÓN DE PAQUETES ========== */
+.seccion-paquetes {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #3498db;
+    height: fit-content;
+}
+
+.seccion-paquetes .titulo-seccion,
+.seccion-pedidos .titulo-seccion {
+    color: #2c3e50;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.radio-option-nuevo {
+    display: flex;
+    align-items: center;
+    padding: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: white;
+    border: 2px solid #ecf0f1;
+}
+
+.radio-option-nuevo:hover {
+    background: #ecf0f1;
+    border-color: #3498db;
+    box-shadow: 0 2px 8px rgba(52, 152, 219, 0.15);
+}
+
+.radio-option-nuevo input[type="radio"] {
+    margin: 0;
+    margin-right: 12px;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #3498db;
+}
+
+.radio-custom {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #bdc3c7;
+    border-radius: 50%;
+    margin-right: 12px;
+    position: relative;
+    background: white;
+    pointer-events: none;
+}
+
+.radio-option-nuevo input[type="radio"]:checked + .radio-custom {
+    background: #3498db;
+    border-color: #3498db;
+}
+
+.radio-option-nuevo input[type="radio"]:checked + .radio-custom::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: white;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.option-text {
+    font-weight: 500;
+    color: #2c3e50;
+    font-size: 14px;
+}
+
+/* ========== SECCIÓN DE PEDIDOS ========== */
+.seccion-pedidos {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #3498db;
+    height: fit-content;
+}
+
+.lista-productos {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.producto-row {
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    background: white;
+    border-radius: 6px;
+    border: 2px solid #ecf0f1;
+    transition: all 0.3s ease;
+}
+
+.producto-row:hover {
+    border-color: #3498db;
+    box-shadow: 0 2px 8px rgba(52, 152, 219, 0.15);
+}
+
+.producto-row .cantidad-input-nuevo {
+    width: 100%;
+    margin: 0;
+}
+
+.cantidad-input-nuevo {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #3498db;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    color: #2c3e50;
+    background: white;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.cantidad-input-nuevo:focus {
+    outline: none;
+    border-color: #2980b9;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.cantidad-input-nuevo::placeholder {
+    color: #bbb;
+}
+
+.producto-datos {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 15px;
+    align-items: center;
+}
+
+.producto-nombre {
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 14px;
+}
+
+.producto-precio {
+    font-weight: 700;
+    color: #3498db;
+    font-size: 15px;
+    min-width: 70px;
+    text-align: right;
+}
+
+/* ========== SECCIÓN PAGO ========== */
+.seccion-pago {
+    background: #f8f9fa;
+    padding: 35px;
+    border-radius: 8px;
+    border-left: 5px solid #3498db;
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 50px;
+    align-items: flex-end;
+    margin-top: 30px;
+}
+
+.columna-calculo,
+.columna-pago,
+.columna-boton {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.fila-calculo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.fila-calculo label {
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 14px;
+    min-width: 100px;
+}
+
+.input-calculo-nuevo {
+    padding: 10px 12px;
+    border: 2px solid #3498db;
+    border-radius: 6px;
+    font-size: 14px;
+    background: white;
+    color: #2c3e50;
+    font-weight: 600;
+    text-align: right;
+    min-width: 140px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-calculo-nuevo:focus {
+    outline: none;
+    border-color: #2980b9;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.input-total-nuevo {
+    background: #ecf0f1;
+    border-color: #3498db;
+    color: #3498db;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.btn-pagar-nuevo {
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    height: fit-content;
+    min-width: 120px;
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+.btn-pagar-nuevo:hover {
+    background: linear-gradient(135deg, #2980b9 0%, #1f618d 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(52, 152, 219, 0.4);
+}
+
+.btn-pagar-nuevo:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(52, 152, 219, 0.3);
+}
+
+/* ========== RESPONSIVIDAD PARA TABLET ========== */
+@media (max-width: 900px) {
+    .contenedor-principal {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .seccion-pago {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .btn-pagar-nuevo {
+        width: 100%;
+        min-width: unset;
+    }
+}
+
+/* ========== RESPONSIVIDAD PARA MOBILE ========== */
+@media (max-width: 600px) {
+    .formulario-ventas-nuevo {
+        padding: 15px;
+    }
+
+    .seccion-paquetes,
+    .seccion-pedidos,
+    .seccion-pago {
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    .seccion-paquetes .titulo-seccion,
+    .seccion-pedidos .titulo-seccion {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+    .radio-option-nuevo {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .producto-row {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .producto-nombre-precio {
+        flex: 0 0 50px;
+    }
+
+    .cantidad-input-nuevo {
+        padding: 6px;
+        font-size: 13px;
+    }
+
+    .producto-datos {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+    }
+
+    .producto-precio {
+        text-align: left;
+        font-size: 13px;
+    }
+
+    .fila-calculo {
+        justify-content: space-between;
+    }
+
+    .fila-calculo label {
+        font-size: 13px;
+        min-width: 70px;
+    }
+
+    .input-calculo-nuevo {
+        min-width: 100px;
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    .btn-pagar-nuevo {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+
+/* ========== RESUMEN DE PAGO ========== */
+.pago-resumen {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.tabla-carrito {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.tabla-carrito th {
+    background-color: #ecf0f1;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+}
+
+.tabla-carrito td {
+    padding: 12px;
+    border-bottom: 1px solid #ecf0f1;
+    color: #2c3e50;
+}
+
+.tabla-carrito tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* ========== CÁLCULOS ========== */
+.cálculos {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.calc-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.calc-row:last-child {
+    margin-bottom: 0;
+}
+
+.calc-row label {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.input-calculo {
+    padding: 10px;
+    border: 2px solid #3498db;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: white;
+    min-width: 150px;
+    text-align: right;
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+.input-total {
+    background-color: #d5f4e6;
+    border-color: #27ae60;
+    font-size: 16px;
+    color: #27ae60;
+    font-weight: 700;
+}
+
+.total-calc {
+    padding-top: 12px;
+    border-top: 2px solid #ecf0f1;
+    margin-top: 12px;
+}
+
+.total-calc label {
+    color: #2c3e50;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.formulario-pago {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* ========== RECIBO ========== */
+.recibo-contenedor {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.recibo {
+    background: white;
+    border-radius: 8px;
+    padding: 40px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+    border-left: 5px solid #27ae60;
+}
+
+.recibo h2 {
+    color: #27ae60;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.fecha {
+    text-align: center;
+    color: #7f8c8d;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.recibo hr {
+    border: none;
+    border-top: 2px solid #ecf0f1;
+    margin: 20px 0;
+}
+
+.recibo h3 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.tabla-recibo {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.tabla-recibo th {
+    background-color: #f8f9fa;
+    padding: 10px;
+    text-align: left;
+    font-weight: 600;
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+}
+
+.tabla-recibo td {
+    padding: 10px;
+    border-bottom: 1px solid #ecf0f1;
+    color: #2c3e50;
+}
+
+.resumen-pago {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.linea-calculo {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+.linea-calculo:not(.total-line) {
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.total-line {
+    padding-top: 8px;
+    color: #2c3e50;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.cambio-line {
+    color: #27ae60;
+    font-weight: 700;
+    font-size: 16px;
+    padding-top: 8px;
+    border-top: 1px solid #ecf0f1;
+    margin-top: 8px;
+}
+
+.botones-recibo {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.botones-recibo .btn {
+    flex: 1;
+}
+
+/* ========== CONTENEDOR ANTIGUO (COMPATIBILIDAD) ========== */
+.contenedor {
+    width: 350px;
+    background: rgb(172, 212, 224);
+    margin: 60px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.contenedor h2 {
+    text-align: center;
+    color: #1c03fd;
+}
+
+.bienvenido {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.tabla-contenedor {
+    width: 100%;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.tabla-contenedor h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1c03fd;
+}
+
+.tabla-contenedor table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-contenedor th,
+.tabla-contenedor td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.tabla-contenedor th {
+    background-color: #1c03fd;
+    color: white;
+}
+
+.exito {
+    color: green;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.error {
+    color: red;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .header-ventas {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .formulario-ventas {
+        padding: 20px;
+    }
+
+    .productos-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+
+    .calc-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .input-calculo {
+        width: 100%;
+        min-width: unset;
+    }
+
+    .botones-recibo {
+        flex-direction: column;
+    }
+
+    .form-box {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .formulario-ventas {
+        padding: 15px;
+    }
+
+    .productos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recibo {
+        padding: 20px;
+    }
+
+    .header-ventas h1 {
+        font-size: 20px;
+    }
+
+    .usuario-info {
+        flex-direction: column;
+        width: 100%;
+    }
+}
